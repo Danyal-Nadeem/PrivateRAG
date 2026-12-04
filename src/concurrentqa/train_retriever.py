@@ -27,11 +27,14 @@ def train_bi_encoder(
     model_name: str = "BAAI/bge-base-en-v1.5",
     output_dir: str | Path = PROJECT_ROOT / "models" / "concurrentqa-retriever",
     epochs: int = 2,
-    batch_size: int = 32,
+    batch_size: int = 8,
+    grad_accum: int = 4,
     lr: float = 2e-5,
+    max_seq_length: int = 256,
     max_samples: int | None = None,
 ) -> Path:
     """Fine-tune a SentenceTransformer bi-encoder with MultipleNegativesRankingLoss."""
+    import gc
     import torch
     from datasets import Dataset, load_dataset
     from sentence_transformers import (
@@ -41,7 +44,7 @@ def train_bi_encoder(
     )
     from sentence_transformers.losses import MultipleNegativesRankingLoss
 
-    print(f"[Retriever] Loading stanfordnlp/concurrentqa-retrieval...")
+    print("[Retriever] Loading stanfordnlp/concurrentqa-retrieval...")
     ds = load_dataset("stanfordnlp/concurrentqa-retrieval")
     triplets = build_retrieval_triplets(ds["train"], max_negatives_per_pos=1)
     if max_samples:
@@ -51,6 +54,7 @@ def train_bi_encoder(
     train_dataset = Dataset.from_list(triplets)
 
     model = SentenceTransformer(model_name)
+    model.max_seq_length = max_seq_length
     loss = MultipleNegativesRankingLoss(model)
 
     output_path = Path(output_dir)
@@ -63,8 +67,9 @@ def train_bi_encoder(
         output_dir=str(output_path),
         num_train_epochs=epochs,
         per_device_train_batch_size=batch_size,
+        gradient_accumulation_steps=grad_accum,
         learning_rate=lr,
-        warmup_ratio=0.1,
+        warmup_steps=0.1,
         bf16=use_bf16,
         fp16=use_fp16,
         logging_steps=100,
@@ -82,6 +87,12 @@ def train_bi_encoder(
     trainer.train()
     model.save_pretrained(str(output_path))
     print(f"[Retriever] Saved fine-tuned bi-encoder to {output_path}")
+
+    del trainer, model
+    gc.collect()
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
+
     return output_path
 
 
@@ -143,8 +154,10 @@ def main() -> None:
     parser.add_argument("--retriever_model", default="BAAI/bge-base-en-v1.5")
     parser.add_argument("--reranker_model", default="BAAI/bge-reranker-base")
     parser.add_argument("--epochs", type=int, default=2)
-    parser.add_argument("--batch_size", type=int, default=32)
+    parser.add_argument("--batch_size", type=int, default=8)
+    parser.add_argument("--grad_accum", type=int, default=4)
     parser.add_argument("--lr", type=float, default=2e-5)
+    parser.add_argument("--max_seq_length", type=int, default=256)
     parser.add_argument("--max_samples", type=int, default=None)
     parser.add_argument("--skip_reranker", action="store_true")
     args = parser.parse_args()
@@ -153,14 +166,16 @@ def main() -> None:
         model_name=args.retriever_model,
         epochs=args.epochs,
         batch_size=args.batch_size,
+        grad_accum=args.grad_accum,
         lr=args.lr,
+        max_seq_length=args.max_seq_length,
         max_samples=args.max_samples,
     )
     if not args.skip_reranker:
         train_cross_encoder(
             model_name=args.reranker_model,
             epochs=1,
-            batch_size=args.batch_size,
+            batch_size=max(8, args.batch_size),
             lr=args.lr,
             max_samples=args.max_samples or 30000,
         )

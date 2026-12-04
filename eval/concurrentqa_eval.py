@@ -156,21 +156,21 @@ def run_eval(
 
     default_ret = PROJECT_ROOT / "models" / "concurrentqa-retriever"
     ret_model_id = retriever_path or (
-        str(default_ret) if default_ret.exists() else "sentence-transformers/all-MiniLM-L6-v2"
+        str(default_ret) if (default_ret / "config.json").exists() else "sentence-transformers/all-MiniLM-L6-v2"
     )
     print(f"[Eval] Loading retriever: {ret_model_id}")
     embed_model = SentenceTransformer(ret_model_id)
 
     reranker = None
     default_rerank = PROJECT_ROOT / "models" / "concurrentqa-reranker"
-    rerank_id = reranker_path or (str(default_rerank) if default_rerank.exists() else None)
+    rerank_id = reranker_path or (str(default_rerank) if (default_rerank / "config.json").exists() else None)
     if rerank_id:
         print(f"[Eval] Loading reranker: {rerank_id}")
         reranker = CrossEncoder(rerank_id)
 
     default_reader = PROJECT_ROOT / "models" / "concurrentqa-reader"
     reader_id = reader_path or (
-        str(default_reader) if default_reader.exists() else "google/flan-t5-base"
+        str(default_reader) if (default_reader / "config.json").exists() else "google/flan-t5-base"
     )
     print(f"[Eval] Loading reader: {reader_id}")
     device = "cuda" if torch.cuda.is_available() else "cpu"

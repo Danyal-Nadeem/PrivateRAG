@@ -24,10 +24,10 @@ def train_reader(
     model_name: str = "google/flan-t5-base",
     output_dir: str | Path = PROJECT_ROOT / "models" / "concurrentqa-reader",
     epochs: int = 3,
-    batch_size: int = 8,
-    grad_accum: int = 4,
+    batch_size: int = 2,
+    grad_accum: int = 16,
     lr: float = 1e-4,
-    max_input_length: int = 1024,
+    max_input_length: int = 768,
     max_target_length: int = 64,
     max_samples: int | None = None,
 ) -> Path:
@@ -100,6 +100,8 @@ def train_reader(
         save_total_limit=1,
         load_best_model_at_end=True,
         bf16=use_bf16,
+        gradient_checkpointing=True,
+        optim="adafactor",
         predict_with_generate=False,
         logging_steps=100,
         report_to="none",
@@ -125,8 +127,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Fine-tune Flan-T5 reader on ConcurrentQA.")
     parser.add_argument("--model_name", default="google/flan-t5-base")
     parser.add_argument("--epochs", type=int, default=3)
-    parser.add_argument("--batch_size", type=int, default=8)
-    parser.add_argument("--grad_accum", type=int, default=4)
+    parser.add_argument("--batch_size", type=int, default=2)
+    parser.add_argument("--grad_accum", type=int, default=16)
     parser.add_argument("--lr", type=float, default=1e-4)
     parser.add_argument("--max_samples", type=int, default=None)
     args = parser.parse_args()
