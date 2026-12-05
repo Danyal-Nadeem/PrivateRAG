@@ -153,27 +153,33 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Fine-tune ConcurrentQA retriever & reranker.")
     parser.add_argument("--retriever_model", default="BAAI/bge-base-en-v1.5")
     parser.add_argument("--reranker_model", default="BAAI/bge-reranker-base")
+    parser.add_argument("--retriever_output_dir", default=str(PROJECT_ROOT / "models" / "concurrentqa-retriever"))
+    parser.add_argument("--reranker_output_dir", default=str(PROJECT_ROOT / "models" / "concurrentqa-reranker"))
     parser.add_argument("--epochs", type=int, default=2)
     parser.add_argument("--batch_size", type=int, default=8)
     parser.add_argument("--grad_accum", type=int, default=4)
     parser.add_argument("--lr", type=float, default=2e-5)
     parser.add_argument("--max_seq_length", type=int, default=256)
     parser.add_argument("--max_samples", type=int, default=None)
+    parser.add_argument("--skip_bi_encoder", action="store_true")
     parser.add_argument("--skip_reranker", action="store_true")
     args = parser.parse_args()
 
-    train_bi_encoder(
-        model_name=args.retriever_model,
-        epochs=args.epochs,
-        batch_size=args.batch_size,
-        grad_accum=args.grad_accum,
-        lr=args.lr,
-        max_seq_length=args.max_seq_length,
-        max_samples=args.max_samples,
-    )
+    if not args.skip_bi_encoder:
+        train_bi_encoder(
+            model_name=args.retriever_model,
+            output_dir=args.retriever_output_dir,
+            epochs=args.epochs,
+            batch_size=args.batch_size,
+            grad_accum=args.grad_accum,
+            lr=args.lr,
+            max_seq_length=args.max_seq_length,
+            max_samples=args.max_samples,
+        )
     if not args.skip_reranker:
         train_cross_encoder(
             model_name=args.reranker_model,
+            output_dir=args.reranker_output_dir,
             epochs=1,
             batch_size=max(8, args.batch_size),
             lr=args.lr,

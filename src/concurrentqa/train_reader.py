@@ -30,6 +30,7 @@ def train_reader(
     max_input_length: int = 768,
     max_target_length: int = 64,
     max_samples: int | None = None,
+    resume_from_checkpoint: str | bool | None = None,
 ) -> Path:
     """Fine-tune a Flan-T5 reader on ConcurrentQA gold + distractor passages."""
     import torch
@@ -89,21 +90,23 @@ def train_reader(
 
     training_args = Seq2SeqTrainingArguments(
         output_dir=str(output_path),
-        eval_strategy="epoch",
-        save_strategy="epoch",
+        eval_strategy="steps",
+        eval_steps=200,
+        save_strategy="steps",
+        save_steps=200,
         learning_rate=lr,
         per_device_train_batch_size=batch_size,
         per_device_eval_batch_size=batch_size,
         gradient_accumulation_steps=grad_accum,
         num_train_epochs=epochs,
         weight_decay=0.01,
-        save_total_limit=1,
+        save_total_limit=2,
         load_best_model_at_end=True,
         bf16=use_bf16,
         gradient_checkpointing=True,
         optim="adafactor",
         predict_with_generate=False,
-        logging_steps=100,
+        logging_steps=50,
         report_to="none",
     )
 
@@ -116,7 +119,14 @@ def train_reader(
         data_collator=DataCollatorForSeq2Seq(tokenizer, model=model),
     )
 
-    trainer.train()
+    resume_arg = None
+    if resume_from_checkpoint == "auto":
+        ckpts = sorted(output_path.glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[-1]))
+        resume_arg = str(ckpts[-1]) if ckpts else None
+    elif resume_from_checkpoint:
+        resume_arg = resume_from_checkpoint
+
+    trainer.train(resume_from_checkpoint=resume_arg)
     model.save_pretrained(str(output_path))
     tokenizer.save_pretrained(str(output_path))
     print(f"[Reader] Saved fine-tuned reader to {output_path}")
@@ -126,20 +136,24 @@ def train_reader(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Fine-tune Flan-T5 reader on ConcurrentQA.")
     parser.add_argument("--model_name", default="google/flan-t5-base")
+    parser.add_argument("--output_dir", default=str(PROJECT_ROOT / "models" / "concurrentqa-reader"))
     parser.add_argument("--epochs", type=int, default=3)
     parser.add_argument("--batch_size", type=int, default=2)
     parser.add_argument("--grad_accum", type=int, default=16)
     parser.add_argument("--lr", type=float, default=1e-4)
     parser.add_argument("--max_samples", type=int, default=None)
+    parser.add_argument("--resume_from_checkpoint", default=None, help="Path or 'auto' to resume latest checkpoint")
     args = parser.parse_args()
 
     train_reader(
         model_name=args.model_name,
+        output_dir=args.output_dir,
         epochs=args.epochs,
         batch_size=args.batch_size,
         grad_accum=args.grad_accum,
         lr=args.lr,
         max_samples=args.max_samples,
+        resume_from_checkpoint=args.resume_from_checkpoint,
     )
 
 
