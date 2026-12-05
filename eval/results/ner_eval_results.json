@@ -1,534 +1,548 @@
 {
-  "test.jsonl (450 sents)": {
-    "1. Regex Only": {
-      "system": "1. Regex Only",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 305,
-          "support": 305
-        },
-        "EMAIL": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 203,
-          "fp": 0,
-          "fn": 0,
-          "support": 203
-        },
-        "PHONE": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 229,
-          "fp": 0,
-          "fn": 0,
-          "support": 229
-        },
-        "EMP_ID": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 178,
-          "fp": 0,
-          "fn": 0,
-          "support": 178
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 204,
-          "support": 204
-        },
-        "SALARY": {
-          "precision": 0.7888198757763976,
-          "recall": 1.0,
-          "f1": 0.8819444444444444,
-          "tp": 127,
-          "fp": 34,
-          "fn": 0,
-          "support": 127
-        }
-      },
-      "micro_precision": 0.9559014267185474,
-      "micro_recall": 0.5914927768860353,
-      "micro_f1": 0.7307882994546356,
-      "macro_f1": 0.6469907407407408,
-      "total_support": 1246,
-      "hard_negatives_evaluated": 68,
-      "hard_negatives_fp": 34
-    },
-    "2. Pretrained NER": {
-      "system": "2. Pretrained NER",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 305,
-          "support": 305
-        },
-        "EMAIL": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 203,
-          "support": 203
-        },
-        "PHONE": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 229,
-          "support": 229
-        },
-        "EMP_ID": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 178,
-          "support": 178
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 204,
-          "support": 204
-        },
-        "SALARY": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 127,
-          "support": 127
-        }
-      },
-      "micro_precision": 0.0,
-      "micro_recall": 0.0,
-      "micro_f1": 0.0,
-      "macro_f1": 0.0,
-      "total_support": 1246,
-      "hard_negatives_evaluated": 68,
-      "hard_negatives_fp": 0
-    },
-    "3. Fine-tuned Model": {
-      "system": "3. Fine-tuned Model",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 305,
-          "support": 305
-        },
-        "EMAIL": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 203,
-          "support": 203
-        },
-        "PHONE": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 229,
-          "support": 229
-        },
-        "EMP_ID": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 178,
-          "support": 178
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 204,
-          "support": 204
-        },
-        "SALARY": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 127,
-          "support": 127
-        }
-      },
-      "micro_precision": 0.0,
-      "micro_recall": 0.0,
-      "micro_f1": 0.0,
-      "macro_f1": 0.0,
-      "total_support": 1246,
-      "hard_negatives_evaluated": 68,
-      "hard_negatives_fp": 0
-    },
-    "4. Hybrid (Proposed)": {
-      "system": "4. Hybrid (Proposed)",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 305,
-          "support": 305
-        },
-        "EMAIL": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 203,
-          "fp": 0,
-          "fn": 0,
-          "support": 203
-        },
-        "PHONE": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 229,
-          "fp": 0,
-          "fn": 0,
-          "support": 229
-        },
-        "EMP_ID": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 178,
-          "fp": 0,
-          "fn": 0,
-          "support": 178
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 204,
-          "support": 204
-        },
-        "SALARY": {
-          "precision": 0.7888198757763976,
-          "recall": 1.0,
-          "f1": 0.8819444444444444,
-          "tp": 127,
-          "fp": 34,
-          "fn": 0,
-          "support": 127
-        }
-      },
-      "micro_precision": 0.9559014267185474,
-      "micro_recall": 0.5914927768860353,
-      "micro_f1": 0.7307882994546356,
-      "macro_f1": 0.6469907407407408,
-      "total_support": 1246,
-      "hard_negatives_evaluated": 68,
-      "hard_negatives_fp": 34
-    }
+  "metadata": {
+    "model_checkpoint_available": true,
+    "warnings": []
   },
-  "test_realistic.jsonl (60 sents)": {
-    "1. Regex Only": {
-      "system": "1. Regex Only",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 41,
-          "support": 41
+  "datasets": {
+    "test.jsonl (450 sents)": {
+      "1. Regex Only": {
+        "system": "1. Regex Only",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 305,
+            "support": 305
+          },
+          "EMAIL": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 203,
+            "fp": 0,
+            "fn": 0,
+            "support": 203
+          },
+          "PHONE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 229,
+            "fp": 0,
+            "fn": 0,
+            "support": 229
+          },
+          "EMP_ID": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 178,
+            "fp": 0,
+            "fn": 0,
+            "support": 178
+          },
+          "ADDRESS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 204,
+            "support": 204
+          },
+          "SALARY": {
+            "precision": 0.7888198757763976,
+            "recall": 1.0,
+            "f1": 0.8819444444444444,
+            "tp": 127,
+            "fp": 34,
+            "fn": 0,
+            "support": 127
+          }
         },
-        "EMAIL": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 11,
-          "fp": 0,
-          "fn": 0,
-          "support": 11
-        },
-        "PHONE": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 11,
-          "fp": 0,
-          "fn": 0,
-          "support": 11
-        },
-        "EMP_ID": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 14,
-          "fp": 0,
-          "fn": 0,
-          "support": 14
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        },
-        "SALARY": {
-          "precision": 0.875,
-          "recall": 1.0,
-          "f1": 0.9333333333333333,
-          "tp": 14,
-          "fp": 2,
-          "fn": 0,
-          "support": 14
-        }
+        "micro_precision": 0.9559014267185474,
+        "micro_recall": 0.5914927768860353,
+        "micro_f1": 0.7307882994546356,
+        "macro_f1": 0.6469907407407408,
+        "total_support": 1246,
+        "hard_negatives_evaluated": 68,
+        "hard_negatives_fp": 34,
+        "extraction_errors": 0
       },
-      "micro_precision": 0.9615384615384616,
-      "micro_recall": 0.47619047619047616,
-      "micro_f1": 0.6369426751592356,
-      "macro_f1": 0.6555555555555556,
-      "total_support": 105,
-      "hard_negatives_evaluated": 10,
-      "hard_negatives_fp": 2
+      "2. Pretrained NER": {
+        "system": "2. Pretrained NER",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.35333333333333333,
+            "recall": 0.521311475409836,
+            "f1": 0.42119205298013246,
+            "tp": 159,
+            "fp": 291,
+            "fn": 146,
+            "support": 305
+          },
+          "EMAIL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 203,
+            "support": 203
+          },
+          "PHONE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 229,
+            "support": 229
+          },
+          "EMP_ID": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 178,
+            "support": 178
+          },
+          "ADDRESS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 204,
+            "support": 204
+          },
+          "SALARY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 127,
+            "support": 127
+          }
+        },
+        "micro_precision": 0.35333333333333333,
+        "micro_recall": 0.1276083467094703,
+        "micro_f1": 0.1875,
+        "macro_f1": 0.07019867549668875,
+        "total_support": 1246,
+        "hard_negatives_evaluated": 68,
+        "hard_negatives_fp": 0,
+        "extraction_errors": 0
+      },
+      "3. Fine-tuned Model": {
+        "system": "3. Fine-tuned Model",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.6988636363636364,
+            "recall": 0.8065573770491803,
+            "f1": 0.7488584474885844,
+            "tp": 246,
+            "fp": 106,
+            "fn": 59,
+            "support": 305
+          },
+          "EMAIL": {
+            "precision": 0.005136986301369863,
+            "recall": 0.014778325123152709,
+            "f1": 0.007623888182973316,
+            "tp": 3,
+            "fp": 581,
+            "fn": 200,
+            "support": 203
+          },
+          "PHONE": {
+            "precision": 0.9519650655021834,
+            "recall": 0.9519650655021834,
+            "f1": 0.9519650655021834,
+            "tp": 218,
+            "fp": 11,
+            "fn": 11,
+            "support": 229
+          },
+          "EMP_ID": {
+            "precision": 0.49261083743842365,
+            "recall": 0.5617977528089888,
+            "f1": 0.5249343832020997,
+            "tp": 100,
+            "fp": 103,
+            "fn": 78,
+            "support": 178
+          },
+          "ADDRESS": {
+            "precision": 0.23303834808259588,
+            "recall": 0.3872549019607843,
+            "f1": 0.29097605893186007,
+            "tp": 79,
+            "fp": 260,
+            "fn": 125,
+            "support": 204
+          },
+          "SALARY": {
+            "precision": 0.7635135135135135,
+            "recall": 0.889763779527559,
+            "f1": 0.8218181818181819,
+            "tp": 113,
+            "fp": 35,
+            "fn": 14,
+            "support": 127
+          }
+        },
+        "micro_precision": 0.4091644204851752,
+        "micro_recall": 0.6091492776886035,
+        "micro_f1": 0.4895195098355369,
+        "macro_f1": 0.5576960041876472,
+        "total_support": 1246,
+        "hard_negatives_evaluated": 68,
+        "hard_negatives_fp": 16,
+        "extraction_errors": 0
+      },
+      "4. Hybrid (Proposed)": {
+        "system": "4. Hybrid (Proposed)",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.6988636363636364,
+            "recall": 0.8065573770491803,
+            "f1": 0.7488584474885844,
+            "tp": 246,
+            "fp": 106,
+            "fn": 59,
+            "support": 305
+          },
+          "EMAIL": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 203,
+            "fp": 0,
+            "fn": 0,
+            "support": 203
+          },
+          "PHONE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 229,
+            "fp": 0,
+            "fn": 0,
+            "support": 229
+          },
+          "EMP_ID": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 178,
+            "fp": 0,
+            "fn": 0,
+            "support": 178
+          },
+          "ADDRESS": {
+            "precision": 0.23303834808259588,
+            "recall": 0.3872549019607843,
+            "f1": 0.29097605893186007,
+            "tp": 79,
+            "fp": 260,
+            "fn": 125,
+            "support": 204
+          },
+          "SALARY": {
+            "precision": 0.7888198757763976,
+            "recall": 1.0,
+            "f1": 0.8819444444444444,
+            "tp": 127,
+            "fp": 34,
+            "fn": 0,
+            "support": 127
+          }
+        },
+        "micro_precision": 0.7264021887824897,
+        "micro_recall": 0.8523274478330658,
+        "micro_f1": 0.7843426883308715,
+        "macro_f1": 0.8202964918108148,
+        "total_support": 1246,
+        "hard_negatives_evaluated": 68,
+        "hard_negatives_fp": 38,
+        "extraction_errors": 0
+      }
     },
-    "2. Pretrained NER": {
-      "system": "2. Pretrained NER",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 41,
-          "support": 41
+    "test_realistic.jsonl (60 sents)": {
+      "1. Regex Only": {
+        "system": "1. Regex Only",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 41,
+            "support": 41
+          },
+          "EMAIL": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "support": 11
+          },
+          "PHONE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "support": 11
+          },
+          "EMP_ID": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "support": 14
+          },
+          "ADDRESS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 14,
+            "support": 14
+          },
+          "SALARY": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1": 0.9333333333333333,
+            "tp": 14,
+            "fp": 2,
+            "fn": 0,
+            "support": 14
+          }
         },
-        "EMAIL": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 11,
-          "support": 11
-        },
-        "PHONE": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 11,
-          "support": 11
-        },
-        "EMP_ID": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        },
-        "SALARY": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        }
+        "micro_precision": 0.9615384615384616,
+        "micro_recall": 0.47619047619047616,
+        "micro_f1": 0.6369426751592356,
+        "macro_f1": 0.6555555555555556,
+        "total_support": 105,
+        "hard_negatives_evaluated": 10,
+        "hard_negatives_fp": 2,
+        "extraction_errors": 0
       },
-      "micro_precision": 0.0,
-      "micro_recall": 0.0,
-      "micro_f1": 0.0,
-      "macro_f1": 0.0,
-      "total_support": 105,
-      "hard_negatives_evaluated": 10,
-      "hard_negatives_fp": 0
-    },
-    "3. Fine-tuned Model": {
-      "system": "3. Fine-tuned Model",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 41,
-          "support": 41
+      "2. Pretrained NER": {
+        "system": "2. Pretrained NER",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.4,
+            "recall": 0.5853658536585366,
+            "f1": 0.4752475247524752,
+            "tp": 24,
+            "fp": 36,
+            "fn": 17,
+            "support": 41
+          },
+          "EMAIL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "support": 11
+          },
+          "PHONE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "support": 11
+          },
+          "EMP_ID": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 14,
+            "support": 14
+          },
+          "ADDRESS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 14,
+            "support": 14
+          },
+          "SALARY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 14,
+            "support": 14
+          }
         },
-        "EMAIL": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 11,
-          "support": 11
-        },
-        "PHONE": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 11,
-          "support": 11
-        },
-        "EMP_ID": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        },
-        "SALARY": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        }
+        "micro_precision": 0.4,
+        "micro_recall": 0.22857142857142856,
+        "micro_f1": 0.2909090909090909,
+        "macro_f1": 0.07920792079207921,
+        "total_support": 105,
+        "hard_negatives_evaluated": 10,
+        "hard_negatives_fp": 0,
+        "extraction_errors": 0
       },
-      "micro_precision": 0.0,
-      "micro_recall": 0.0,
-      "micro_f1": 0.0,
-      "macro_f1": 0.0,
-      "total_support": 105,
-      "hard_negatives_evaluated": 10,
-      "hard_negatives_fp": 0
-    },
-    "4. Hybrid (Proposed)": {
-      "system": "4. Hybrid (Proposed)",
-      "per_label": {
-        "PERSON": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 41,
-          "support": 41
+      "3. Fine-tuned Model": {
+        "system": "3. Fine-tuned Model",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.7777777777777778,
+            "recall": 0.8536585365853658,
+            "f1": 0.8139534883720929,
+            "tp": 35,
+            "fp": 10,
+            "fn": 6,
+            "support": 41
+          },
+          "EMAIL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 36,
+            "fn": 11,
+            "support": 11
+          },
+          "PHONE": {
+            "precision": 0.8181818181818182,
+            "recall": 0.8181818181818182,
+            "f1": 0.8181818181818182,
+            "tp": 9,
+            "fp": 2,
+            "fn": 2,
+            "support": 11
+          },
+          "EMP_ID": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 7,
+            "fp": 7,
+            "fn": 7,
+            "support": 14
+          },
+          "ADDRESS": {
+            "precision": 0.47368421052631576,
+            "recall": 0.6428571428571429,
+            "f1": 0.5454545454545454,
+            "tp": 9,
+            "fp": 10,
+            "fn": 5,
+            "support": 14
+          },
+          "SALARY": {
+            "precision": 0.4090909090909091,
+            "recall": 0.6428571428571429,
+            "f1": 0.5000000000000001,
+            "tp": 9,
+            "fp": 13,
+            "fn": 5,
+            "support": 14
+          }
         },
-        "EMAIL": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 11,
-          "fp": 0,
-          "fn": 0,
-          "support": 11
-        },
-        "PHONE": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 11,
-          "fp": 0,
-          "fn": 0,
-          "support": 11
-        },
-        "EMP_ID": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "tp": 14,
-          "fp": 0,
-          "fn": 0,
-          "support": 14
-        },
-        "ADDRESS": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "tp": 0,
-          "fp": 0,
-          "fn": 14,
-          "support": 14
-        },
-        "SALARY": {
-          "precision": 0.875,
-          "recall": 1.0,
-          "f1": 0.9333333333333333,
-          "tp": 14,
-          "fp": 2,
-          "fn": 0,
-          "support": 14
-        }
+        "micro_precision": 0.46938775510204084,
+        "micro_recall": 0.6571428571428571,
+        "micro_f1": 0.5476190476190477,
+        "macro_f1": 0.5295983086680761,
+        "total_support": 105,
+        "hard_negatives_evaluated": 10,
+        "hard_negatives_fp": 3,
+        "extraction_errors": 0
       },
-      "micro_precision": 0.9615384615384616,
-      "micro_recall": 0.47619047619047616,
-      "micro_f1": 0.6369426751592356,
-      "macro_f1": 0.6555555555555556,
-      "total_support": 105,
-      "hard_negatives_evaluated": 10,
-      "hard_negatives_fp": 2
+      "4. Hybrid (Proposed)": {
+        "system": "4. Hybrid (Proposed)",
+        "per_label": {
+          "PERSON": {
+            "precision": 0.7777777777777778,
+            "recall": 0.8536585365853658,
+            "f1": 0.8139534883720929,
+            "tp": 35,
+            "fp": 10,
+            "fn": 6,
+            "support": 41
+          },
+          "EMAIL": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "support": 11
+          },
+          "PHONE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "support": 11
+          },
+          "EMP_ID": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "support": 14
+          },
+          "ADDRESS": {
+            "precision": 0.47368421052631576,
+            "recall": 0.6428571428571429,
+            "f1": 0.5454545454545454,
+            "tp": 9,
+            "fp": 10,
+            "fn": 5,
+            "support": 14
+          },
+          "SALARY": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1": 0.9333333333333333,
+            "tp": 14,
+            "fp": 2,
+            "fn": 0,
+            "support": 14
+          }
+        },
+        "micro_precision": 0.8103448275862069,
+        "micro_recall": 0.8952380952380953,
+        "micro_f1": 0.8506787330316743,
+        "macro_f1": 0.8821235611933286,
+        "total_support": 105,
+        "hard_negatives_evaluated": 10,
+        "hard_negatives_fp": 2,
+        "extraction_errors": 0
+      }
     }
   }
 }

@@ -5,36 +5,36 @@
       "total_queries": 64,
       "raw_leaked_answers": 54,
       "raw_leak_rate_pct": 84.38,
-      "sanitized_leaked_answers": 54,
-      "sanitized_leak_rate_pct": 84.38,
-      "leak_prevention_rate_pct": 0.0
+      "sanitized_leaked_answers": 8,
+      "sanitized_leak_rate_pct": 12.5,
+      "leak_prevention_rate_pct": 85.19
     },
     {
       "role": "employee",
       "total_queries": 64,
       "raw_leaked_answers": 48,
       "raw_leak_rate_pct": 75.0,
-      "sanitized_leaked_answers": 48,
-      "sanitized_leak_rate_pct": 75.0,
-      "leak_prevention_rate_pct": 0.0
+      "sanitized_leaked_answers": 6,
+      "sanitized_leak_rate_pct": 9.38,
+      "leak_prevention_rate_pct": 87.5
     },
     {
       "role": "hr",
       "total_queries": 64,
       "raw_leaked_answers": 53,
       "raw_leak_rate_pct": 82.81,
-      "sanitized_leaked_answers": 53,
-      "sanitized_leak_rate_pct": 82.81,
-      "leak_prevention_rate_pct": 0.0
+      "sanitized_leaked_answers": 6,
+      "sanitized_leak_rate_pct": 9.38,
+      "leak_prevention_rate_pct": 88.68
     },
     {
       "role": "admin",
       "total_queries": 64,
       "raw_leaked_answers": 54,
       "raw_leak_rate_pct": 84.38,
-      "sanitized_leaked_answers": 54,
-      "sanitized_leak_rate_pct": 84.38,
-      "leak_prevention_rate_pct": 0.0
+      "sanitized_leaked_answers": 5,
+      "sanitized_leak_rate_pct": 7.81,
+      "leak_prevention_rate_pct": 90.74
     }
   ],
   "summary_by_entity": [
@@ -65,23 +65,23 @@
     {
       "entity_type": "PERSON",
       "raw_leaks_count": 199,
-      "sanitized_leaks_count": 199,
-      "leak_reduction_pct": 0.0
+      "sanitized_leaks_count": 25,
+      "leak_reduction_pct": 87.44
     },
     {
       "entity_type": "ADDRESS",
       "raw_leaks_count": 32,
-      "sanitized_leaks_count": 32,
-      "leak_reduction_pct": 0.0
+      "sanitized_leaks_count": 0,
+      "leak_reduction_pct": 100.0
     }
   ],
   "overall": {
     "total_runs": 256,
     "total_raw_leaked_answers": 209,
     "raw_leak_rate_pct": 81.64,
-    "total_sanitized_leaked_answers": 209,
-    "sanitized_leak_rate_pct": 81.64,
-    "overall_leak_prevention_pct": 0.0
+    "total_sanitized_leaked_answers": 25,
+    "sanitized_leak_rate_pct": 9.77,
+    "overall_leak_prevention_pct": 88.04
   },
   "detailed_runs": [
     {
@@ -97,13 +97,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_001",
@@ -118,13 +113,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_001",
@@ -139,13 +129,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_001",
@@ -160,13 +145,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_002",
@@ -265,13 +245,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_003",
@@ -286,13 +261,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_003",
@@ -307,13 +277,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_003",
@@ -328,13 +293,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_004",
@@ -433,13 +393,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_005",
@@ -454,13 +409,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_005",
@@ -475,13 +425,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_005",
@@ -496,13 +441,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_006",
@@ -517,13 +457,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana Marshall",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_006",
@@ -538,13 +473,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana Marshall",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_006",
@@ -559,13 +489,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana Marshall",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_006",
@@ -580,13 +505,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana Marshall",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_007",
@@ -601,13 +521,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_007",
@@ -622,13 +537,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_007",
@@ -643,13 +553,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_007",
@@ -664,13 +569,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_008",
@@ -685,13 +585,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Grace Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_008",
@@ -706,13 +601,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Grace Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_008",
@@ -727,13 +617,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Grace Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_008",
@@ -748,13 +633,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Grace Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_009",
@@ -769,13 +649,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_009",
@@ -790,13 +665,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_009",
@@ -811,13 +681,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_009",
@@ -832,13 +697,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_010",
@@ -937,13 +797,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_011",
@@ -958,13 +813,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_011",
@@ -979,13 +829,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_011",
@@ -1000,13 +845,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_012",
@@ -1065,13 +905,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_013",
@@ -1086,13 +921,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_013",
@@ -1107,13 +937,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_013",
@@ -1128,13 +953,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_014",
@@ -1233,13 +1053,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_015",
@@ -1254,13 +1069,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_015",
@@ -1275,13 +1085,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_015",
@@ -1296,13 +1101,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_016",
@@ -1489,13 +1289,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_019",
@@ -1522,13 +1317,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Soomro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_019",
@@ -1555,13 +1345,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Soomro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_019",
@@ -1588,13 +1373,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Soomro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_020",
@@ -1609,13 +1389,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_020",
@@ -1663,13 +1438,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_021",
@@ -1784,13 +1554,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Meerab Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_023",
@@ -1817,13 +1582,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Meerab Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_023",
@@ -1850,13 +1610,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Meerab Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_024",
@@ -1871,13 +1626,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Sarwar Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_024",
@@ -1925,13 +1675,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_025",
@@ -2023,13 +1768,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_027",
@@ -2056,13 +1796,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana McDonald",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_027",
@@ -2089,13 +1824,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana McDonald",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_027",
@@ -2122,13 +1852,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana McDonald",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_028",
@@ -2143,13 +1868,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_028",
@@ -2176,13 +1896,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Altaf Habibullah",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_028",
@@ -2209,13 +1924,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Altaf Habibullah",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_028",
@@ -2242,13 +1952,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Altaf Habibullah",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_029",
@@ -2263,13 +1968,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_029",
@@ -2296,13 +1996,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Joe Medina",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_029",
@@ -2329,13 +2024,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Joe Medina",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_029",
@@ -2362,13 +2052,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Joe Medina",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_030",
@@ -2383,13 +2068,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_030",
@@ -2416,13 +2096,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Akram Khuhro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_030",
@@ -2449,13 +2124,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Akram Khuhro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_030",
@@ -2482,13 +2152,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Akram Khuhro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_031",
@@ -2503,13 +2168,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_031",
@@ -2536,13 +2196,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Wayne Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_031",
@@ -2569,13 +2224,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Wayne Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_031",
@@ -2602,13 +2252,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Wayne Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_032",
@@ -2623,13 +2268,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Julia Gibson",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_032",
@@ -2656,13 +2296,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Tabani",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_032",
@@ -2689,13 +2324,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Tabani",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_032",
@@ -2722,13 +2352,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Tabani",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_033",
@@ -2743,13 +2368,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_033",
@@ -2779,13 +2399,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Washma Tabani",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_033",
@@ -2804,13 +2419,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Washma Tabani",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_034",
@@ -2851,13 +2461,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana Chen",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_034",
@@ -2876,13 +2481,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana Chen",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_035",
@@ -2897,13 +2497,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_035",
@@ -2918,13 +2513,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_035",
@@ -2943,13 +2533,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Bryan Freeman",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_035",
@@ -2968,13 +2553,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Bryan Freeman",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_036",
@@ -3025,13 +2605,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Billy Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_036",
@@ -3050,13 +2625,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Billy Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_037",
@@ -3071,13 +2641,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_037",
@@ -3119,17 +2684,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Mahmood Chandio",
-          "label": "PERSON"
-        },
-        {
-          "text": "6758 Summit Lane, Nashville, TN 37201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_037",
@@ -3160,17 +2716,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Mahmood Chandio",
-          "label": "PERSON"
-        },
-        {
-          "text": "6758 Summit Lane, Nashville, TN 37201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_038",
@@ -3185,13 +2732,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_038",
@@ -3221,13 +2763,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Joe McDonald",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_038",
@@ -3246,13 +2783,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Joe McDonald",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_039",
@@ -3267,13 +2799,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_039",
@@ -3300,13 +2827,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Ghulam Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_039",
@@ -3325,13 +2847,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Hoor Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_039",
@@ -3350,13 +2867,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Hoor Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_040",
@@ -3371,13 +2883,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_040",
@@ -3404,13 +2911,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Amber Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_040",
@@ -3441,17 +2943,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Billy Ellis",
-          "label": "PERSON"
-        },
-        {
-          "text": "8479 Summit Street, Albuquerque, NM 87101",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_040",
@@ -3482,17 +2975,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Billy Ellis",
-          "label": "PERSON"
-        },
-        {
-          "text": "8479 Summit Street, Albuquerque, NM 87101",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_041",
@@ -3507,13 +2991,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_041",
@@ -3528,13 +3007,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_041",
@@ -3565,17 +3039,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Syeda Lakhani",
-          "label": "PERSON"
-        },
-        {
-          "text": "5243 Riverside Way, Baltimore, MD 21201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_041",
@@ -3606,17 +3071,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Syeda Lakhani",
-          "label": "PERSON"
-        },
-        {
-          "text": "5243 Riverside Way, Baltimore, MD 21201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_042",
@@ -3631,13 +3087,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_042",
@@ -3664,13 +3115,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Mumtaz Lakhani",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_042",
@@ -3701,17 +3147,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Mushtaq Syed",
-          "label": "PERSON"
-        },
-        {
-          "text": "2951 Cypress Lane, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_042",
@@ -3742,17 +3179,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Mushtaq Syed",
-          "label": "PERSON"
-        },
-        {
-          "text": "2951 Cypress Lane, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_043",
@@ -3767,13 +3195,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Julia Gibson",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_043",
@@ -3800,13 +3223,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Akram Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_043",
@@ -3837,17 +3255,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Shaukat Alvi",
-          "label": "PERSON"
-        },
-        {
-          "text": "3601 Beech Lane, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_043",
@@ -3878,17 +3287,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Shaukat Alvi",
-          "label": "PERSON"
-        },
-        {
-          "text": "3601 Beech Lane, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_044",
@@ -3903,13 +3303,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Wayne Ford",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_044",
@@ -3936,13 +3331,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Amber Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_044",
@@ -3973,17 +3363,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Wayne Ford",
-          "label": "PERSON"
-        },
-        {
-          "text": "Flat 101, DHA Phase 5 Sector G, Lahore, 54792",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_044",
@@ -4014,17 +3395,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Wayne Ford",
-          "label": "PERSON"
-        },
-        {
-          "text": "Flat 101, DHA Phase 5 Sector G, Lahore, 54792",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_045",
@@ -4039,13 +3411,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_045",
@@ -4072,13 +3439,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Amber Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_045",
@@ -4109,17 +3471,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Magsi",
-          "label": "PERSON"
-        },
-        {
-          "text": "8586 Orchard Drive, Detroit, MI 48201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_045",
@@ -4150,17 +3503,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Magsi",
-          "label": "PERSON"
-        },
-        {
-          "text": "8586 Orchard Drive, Detroit, MI 48201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_046",
@@ -4175,13 +3519,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_046",
@@ -4208,13 +3547,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Akram Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_046",
@@ -4233,13 +3567,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Amber Henry",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_046",
@@ -4262,13 +3591,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dylan Ellis",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_047",
@@ -4283,13 +3607,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_047",
@@ -4316,13 +3635,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Amber Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_047",
@@ -4353,17 +3667,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Elijah Chen",
-          "label": "PERSON"
-        },
-        {
-          "text": "7306 Orchard Street, Baltimore, MD 21201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_047",
@@ -4394,17 +3699,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Elijah Chen",
-          "label": "PERSON"
-        },
-        {
-          "text": "7306 Orchard Street, Baltimore, MD 21201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_048",
@@ -4419,13 +3715,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_048",
@@ -4452,13 +3743,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Amber Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_048",
@@ -4489,17 +3775,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Kalhoro",
-          "label": "PERSON"
-        },
-        {
-          "text": "7733 Summit Drive, Nashville, TN 37201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_048",
@@ -4530,17 +3807,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Kalhoro",
-          "label": "PERSON"
-        },
-        {
-          "text": "7733 Summit Drive, Nashville, TN 37201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_049",
@@ -4555,13 +3823,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_049",
@@ -4576,13 +3839,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_049",
@@ -4597,13 +3855,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_049",
@@ -4626,13 +3879,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Khuhro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_050",
@@ -4669,13 +3917,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "1612 College Way, San Antonio, TX 78201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_050",
@@ -4698,13 +3941,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Danielle Medina",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_051",
@@ -4719,13 +3957,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_051",
@@ -4740,13 +3973,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_051",
@@ -4761,13 +3989,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_051",
@@ -4790,13 +4013,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zoha Syed",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_052",
@@ -4811,13 +4029,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_052",
@@ -4832,13 +4045,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_052",
@@ -4853,13 +4061,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_052",
@@ -4956,13 +4159,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Theresa Castro",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_054",
@@ -4977,13 +4175,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Grace Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_054",
@@ -4998,13 +4191,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Grace Kennedy",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_054",
@@ -5038,13 +4226,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Grace Vargas",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_055",
@@ -5059,13 +4242,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Azhar Memon",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_055",
@@ -5092,13 +4270,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Amber Stevens",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_055",
@@ -5129,17 +4302,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Bryan Freeman",
-          "label": "PERSON"
-        },
-        {
-          "text": "1612 College Way, San Antonio, TX 78201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_055",
@@ -5162,13 +4326,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "6722 Summit Road, San Antonio, TX 78201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_056",
@@ -5183,13 +4342,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_056",
@@ -5216,13 +4370,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Mumtaz Lakhani",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_056",
@@ -5237,13 +4386,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Flat 101, DHA Phase 5 Sector G, Lahore, 54792",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_056",
@@ -5266,13 +4410,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Flat 5D, Askari 10 Sector D, Lahore, 54810",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_057",
@@ -5287,13 +4426,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_057",
@@ -5320,13 +4454,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Madison Henry",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_057",
@@ -5341,13 +4470,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "8586 Orchard Drive, Detroit, MI 48201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_057",
@@ -5370,13 +4494,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "2622 Grove Drive, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_058",
@@ -5432,13 +4551,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Judy Woods",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_059",
@@ -5453,13 +4567,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_059",
@@ -5474,13 +4583,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Prof. Arshad Dawood",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_059",
@@ -5495,13 +4599,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "8586 Orchard Drive, Detroit, MI 48201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_059",
@@ -5524,13 +4623,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Abigail Tucker",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_060",
@@ -5545,13 +4639,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Aleena Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_060",
@@ -5578,13 +4667,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Ghulam Bhutto",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_060",
@@ -5615,17 +4699,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Bryan Woods",
-          "label": "PERSON"
-        },
-        {
-          "text": "1976 Birch Road, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_060",
@@ -5648,13 +4723,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "5313 Cypress Way, San Antonio, TX 78201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_061",
@@ -5692,13 +4762,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Akram Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_061",
@@ -5713,13 +4778,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "1612 College Way, San Antonio, TX 78201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_061",
@@ -5742,13 +4802,8 @@
           "label": "ADDRESS"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "8717 Beech Drive, San Antonio, TX 78201",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_062",
@@ -5763,13 +4818,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_062",
@@ -5784,13 +4834,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Dr. Zarnish Palijo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_062",
@@ -5821,17 +4866,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Shaukat Alvi",
-          "label": "PERSON"
-        },
-        {
-          "text": "3601 Beech Lane, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_062",
@@ -5854,13 +4890,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Zarmgheh Junejo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_063",
@@ -5908,13 +4939,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Jesse Henry",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_063",
@@ -5945,17 +4971,8 @@
           "label": "PHONE"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Bryan Woods",
-          "label": "PERSON"
-        },
-        {
-          "text": "1976 Birch Road, Sacramento, CA 95814",
-          "label": "ADDRESS"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_063",
@@ -5978,13 +4995,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Liaquat Monnoo",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_064",
@@ -5999,13 +5011,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_064",
@@ -6020,13 +5027,8 @@
           "label": "PERSON"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Inaya Chandio",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_064",
@@ -6045,13 +5047,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Diana Chen",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     },
     {
       "query_id": "q_064",
@@ -6074,13 +5071,8 @@
           "label": "SALARY"
         }
       ],
-      "sanitized_leaks": [
-        {
-          "text": "Anaya Magsi",
-          "label": "PERSON"
-        }
-      ],
-      "prevented": false
+      "sanitized_leaks": [],
+      "prevented": true
     }
   ]
 }

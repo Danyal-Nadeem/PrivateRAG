@@ -1,0 +1,83 @@
+{
+  "split": "test",
+  "num_queries": 300,
+  "models": {
+    "retriever": "/content/PrivateRAG/models/concurrentqa-retriever",
+    "reranker": "/content/PrivateRAG/models/concurrentqa-reranker",
+    "reader": "/content/PrivateRAG/models/concurrentqa-reader"
+  },
+  "retrieval": {
+    "passage_recall@1": 30.33,
+    "passage_recall@3": 50.5,
+    "passage_recall@10": 64.17,
+    "strict_multihop_hit@10": 42.67,
+    "mrr": 68.61
+  },
+  "rbac_security": {
+    "intern_leak_rate_filtered": 0.0,
+    "intern_leak_rate_unfiltered": 100.0,
+    "compute_leak_rate_filtered": 0.0
+  },
+  "qa": {
+    "overall_em": 1.33,
+    "overall_f1": 2.51,
+    "by_slice": {
+      "EE": {
+        "em": 1.33,
+        "f1": 2.51,
+        "n": 300
+      }
+    }
+  },
+  "paper_baselines": {
+    "ConcurrentQA-MDR (Overall)": {
+      "em": 48.9,
+      "f1": 56.5,
+      "ee_f1": 49.5,
+      "ew_f1": 66.4,
+      "we_f1": 41.8,
+      "ww_f1": 68.3
+    },
+    "HotpotQA-MDR (No Privacy)": {
+      "em": 45.0,
+      "f1": 53.0,
+      "ee_f1": 28.7,
+      "ew_f1": 61.7,
+      "we_f1": 41.1,
+      "ww_f1": 81.3
+    },
+    "Document Privacy (PAIR)": {
+      "em": 36.1,
+      "f1": 43.0
+    },
+    "Query Privacy (PAIR)": {
+      "em": 19.1,
+      "f1": 23.8
+    },
+    "BM25 Sparse Baseline": {
+      "em": 33.2,
+      "f1": 40.8,
+      "ee_f1": 44.2,
+      "ew_f1": 30.7,
+      "we_f1": 50.2,
+      "ww_f1": 30.5
+    },
+    "Oracle (Gold Passages)": {
+      "em": 74.1,
+      "f1": 83.4,
+      "ee_f1": 66.5,
+      "ew_f1": 87.5,
+      "we_f1": 89.4,
+      "ww_f1": 90.4
+    },
+    "Avg-PR@1 (OOD)": {
+      "recall_at_1": 41.4
+    },
+    "Avg-PR@10 (OOD)": {
+      "recall_at_10": 55.9
+    },
+    "Avg-PR@25 (OOD)": {
+      "recall_at_25": 63.3
+    }
+  }
+}

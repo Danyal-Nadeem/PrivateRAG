@@ -1,9 +1,9 @@
 dataset,system,person_f1,email_f1,phone_f1,emp_id_f1,address_f1,salary_f1,micro_precision,micro_recall,micro_f1,macro_f1,hard_negatives_fp
 test.jsonl (450 sents),1. Regex Only,0.0,100.0,100.0,100.0,0.0,88.2,95.6,59.1,73.1,64.7,34
-test.jsonl (450 sents),2. Pretrained NER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-test.jsonl (450 sents),3. Fine-tuned Model,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-test.jsonl (450 sents),4. Hybrid (Proposed),0.0,100.0,100.0,100.0,0.0,88.2,95.6,59.1,73.1,64.7,34
+test.jsonl (450 sents),2. Pretrained NER,42.1,0.0,0.0,0.0,0.0,0.0,35.3,12.8,18.8,7.0,0
+test.jsonl (450 sents),3. Fine-tuned Model,74.9,0.8,95.2,52.5,29.1,82.2,40.9,60.9,49.0,55.8,16
+test.jsonl (450 sents),4. Hybrid (Proposed),74.9,100.0,100.0,100.0,29.1,88.2,72.6,85.2,78.4,82.0,38
 test_realistic.jsonl (60 sents),1. Regex Only,0.0,100.0,100.0,100.0,0.0,93.3,96.2,47.6,63.7,65.6,2
-test_realistic.jsonl (60 sents),2. Pretrained NER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-test_realistic.jsonl (60 sents),3. Fine-tuned Model,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-test_realistic.jsonl (60 sents),4. Hybrid (Proposed),0.0,100.0,100.0,100.0,0.0,93.3,96.2,47.6,63.7,65.6,2
+test_realistic.jsonl (60 sents),2. Pretrained NER,47.5,0.0,0.0,0.0,0.0,0.0,40.0,22.9,29.1,7.9,0
+test_realistic.jsonl (60 sents),3. Fine-tuned Model,81.4,0.0,81.8,50.0,54.5,50.0,46.9,65.7,54.8,53.0,3
+test_realistic.jsonl (60 sents),4. Hybrid (Proposed),81.4,100.0,100.0,100.0,54.5,93.3,81.0,89.5,85.1,88.2,2
