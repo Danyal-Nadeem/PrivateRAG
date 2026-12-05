@@ -100,7 +100,7 @@ def train_reader(
         gradient_accumulation_steps=grad_accum,
         num_train_epochs=epochs,
         weight_decay=0.01,
-        save_total_limit=2,
+        save_total_limit=1,
         load_best_model_at_end=True,
         bf16=use_bf16,
         gradient_checkpointing=True,
