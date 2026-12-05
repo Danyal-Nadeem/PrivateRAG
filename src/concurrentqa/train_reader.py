@@ -31,6 +31,7 @@ def train_reader(
     max_target_length: int = 64,
     max_samples: int | None = None,
     resume_from_checkpoint: str | bool | None = None,
+    use_lora: bool = False,
 ) -> Path:
     """Fine-tune a Flan-T5 reader on ConcurrentQA gold + distractor passages."""
     import torch
@@ -61,6 +62,19 @@ def train_reader(
 
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     model = AutoModelForSeq2SeqLM.from_pretrained(model_name)
+
+    if use_lora:
+        from peft import LoraConfig, TaskType, get_peft_model
+
+        lora_cfg = LoraConfig(
+            task_type=TaskType.SEQ_2_SEQ_LM,
+            r=16,
+            lora_alpha=32,
+            lora_dropout=0.05,
+            target_modules=["q", "v"],
+        )
+        model = get_peft_model(model, lora_cfg)
+        model.print_trainable_parameters()
 
     def preprocess(batch):
         model_inputs = tokenizer(
@@ -127,6 +141,8 @@ def train_reader(
         resume_arg = resume_from_checkpoint
 
     trainer.train(resume_from_checkpoint=resume_arg)
+    if use_lora:
+        model = model.merge_and_unload()
     model.save_pretrained(str(output_path))
     tokenizer.save_pretrained(str(output_path))
     print(f"[Reader] Saved fine-tuned reader to {output_path}")
@@ -143,6 +159,7 @@ def main() -> None:
     parser.add_argument("--lr", type=float, default=1e-4)
     parser.add_argument("--max_samples", type=int, default=None)
     parser.add_argument("--resume_from_checkpoint", default=None, help="Path or 'auto' to resume latest checkpoint")
+    parser.add_argument("--use_lora", action="store_true", help="Use LoRA (recommended for flan-t5-large on 16GB GPU/RAM)")
     args = parser.parse_args()
 
     train_reader(
@@ -154,6 +171,7 @@ def main() -> None:
         lr=args.lr,
         max_samples=args.max_samples,
         resume_from_checkpoint=args.resume_from_checkpoint,
+        use_lora=args.use_lora,
     )
 
 

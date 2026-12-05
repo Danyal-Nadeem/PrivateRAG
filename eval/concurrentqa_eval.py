@@ -213,15 +213,15 @@ def run_eval(
         intern_levels_filtered.append([r["access_level"] for r in intern_f[:3]])
         intern_levels_unfiltered.append([r["access_level"] for r in retrieved[:3]])
 
-        # 3. Reader QA generation using top-5 retrieved passages
-        ctx = "\n\n".join(format_passage(r["title"], r["text"]) for r in retrieved[:5])
+        # 3. Reader QA generation using top-7 retrieved passages + beam search
+        ctx = "\n\n".join(format_passage(r["title"], r["text"]) for r in retrieved[:7])
         prompt = (
             "Answer the multi-hop question concisely using only the provided context.\n\n"
             f"Context:\n{ctx}\n\nQuestion: {q}\nAnswer:"
         )
         inputs = tokenizer(prompt, return_tensors="pt", max_length=1024, truncation=True).to(device)
         with torch.no_grad():
-            out_ids = reader.generate(**inputs, max_new_tokens=48)
+            out_ids = reader.generate(**inputs, max_new_tokens=48, num_beams=2)
         pred = tokenizer.decode(out_ids[0], skip_special_tokens=True).strip()
 
         em = exact_match_score(pred, gold_ans)
